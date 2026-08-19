@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SafeTalk</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">SafeTalk</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#help">Help</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <h1>You don't have to face everything alone.</h1>
+
+                <p>
+                    Sometimes you just need someone who will listen.
+                    SafeTalk helps you connect with a trained person
+                    when you need someone to talk to.
+                </p>
+
+                <div class="buttons">
+
+                    <button class="primary-btn" onclick="startTalk()">
+                        Talk to Someone
+                    </button>
+
+                    <button class="danger-btn" onclick="unsafeHelp()">
+                        I Feel Unsafe
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section id="about" class="about">
+
+            <h2>A safe place to talk</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <div class="icon">📞</div>
+                    <h3>Talk by Phone</h3>
+                    <p>
+                        Request a call from an available trained
+                        volunteer.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="icon">💬</div>
+                    <h3>Text Chat</h3>
+                    <p>
+                        If talking on the phone isn't comfortable,
+                        choose text-based support.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="icon">🔒</div>
+                    <h3>Privacy First</h3>
+                    <p>
+                        Your personal information should be protected
+                        and handled carefully.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section id="help" class="help">
+
+            <h2>What would you like to do?</h2>
+
+            <div class="help-options">
+
+                <button onclick="requestCall()">
+                    📞 Request a Call
+                </button>
+
+                <button onclick="openChat()">
+                    💬 Start a Chat
+                </button>
+
+                <button onclick="showSafety()">
+                    🛡️ Safety Help
+                </button>
+
+            </div>
+
+            <p id="message"></p>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>© 2026 SafeTalk</p>
+        <p>If you are in immediate danger, contact your local emergency service.</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
