@@ -12,7 +12,7 @@ function requestCall() {
     const message = document.getElementById("message");
 
     message.innerHTML =
-        "📞 Your call request has been received. A trained person can contact you when someone is available.";
+        "📞 Your call request has been received. A trained & good person can contact you when someone is available.";
 
 }
 
