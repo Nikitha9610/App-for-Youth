@@ -22,7 +22,7 @@ function openChat() {
     const message = document.getElementById("message");
 
     message.innerHTML =
-        "💬 Chat support is being prepared. Please stay on this page while we look for an available person.";
+        "💬 Chat support is being prepared. Please stay on this page while we are looking for an available person.";
 
 }
 
